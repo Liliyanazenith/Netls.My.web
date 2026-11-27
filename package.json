@@ -1,0 +1,35 @@
+{
+  "name": "netls",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "tunnel": "expo start --tunnel",
+    "apk": "eas build -p android --profile preview"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "latest",
+    "@react-native-async-storage/async-storage": "latest",
+    "@react-navigation/native": "^7.0.0",
+    "@react-navigation/native-stack": "^7.0.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "expo": "~58.0.0",
+    "expo-audio": "latest",
+    "expo-clipboard": "latest",
+    "expo-document-picker": "latest",
+    "expo-file-system": "latest",
+    "expo-haptics": "latest",
+    "expo-image-picker": "latest",
+    "expo-notifications": "latest",
+    "expo-splash-screen": "latest",
+    "expo-status-bar": "latest",
+    "expo-video": "latest",
+    "expo-video-thumbnails": "latest",
+    "react": "19.3.0",
+    "react-native": "~0.88.0",
+    "react-native-safe-area-context": "latest",
+    "react-native-screens": "latest",
+    "react-native-url-polyfill": "^2.0.0"
+  }
+}

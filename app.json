@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Netls",
+    "slug": "netls",
+    "scheme": "netls",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0B1220",
+    "android": {
+      "package": "com.netls.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2F6BFF"
+      },
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "POST_NOTIFICATIONS",
+        "VIBRATE"
+      ],
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "ios": {
+      "bundleIdentifier": "com.netls.app",
+      "supportsTablet": true
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0B1220",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notif-icon.png",
+          "color": "#2F6BFF",
+          "sounds": [
+            "./assets/sounds/ding.wav",
+            "./assets/sounds/pop.wav",
+            "./assets/sounds/kring.wav"
+          ]
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Netls butuh akses galeri buat kirim foto sama video.",
+          "cameraPermission": "Netls butuh kamera buat foto dan video langsung.",
+          "microphonePermission": "Netls butuh mic buat rekam video."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Netls butuh mic buat rekam pesan suara.",
+          "enableBackgroundPlayback": false
+        }
+      ]
+    ]
+  }
+}
